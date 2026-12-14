@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glowforge Coaster | Bill Robinson</title>
+<meta name="description" content="Bill Robinson, engineering student at Wheaton College. Portfolio of projects, resume and LinkedIn.">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="nav" id="nav"><div class="ni">
+<a class="brand" href="index.html"><img class="logo" src="assets/wheaton-logo.png" alt="Wheaton College logo" onerror="this.style.display='none'"><span>Bill Robinson</span></a>
+<button class="tg" id="tg" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+<nav class="menu" id="menu"><ul><li><a class="nl" href="index.html">Home</a></li><li><a class="nl" href="about.html">About</a></li><li><a class="nl on" href="projects.html">Projects</a></li><li><a class="nl" href="resume.html">Resume</a></li><li><a class="nl" href="linkedin.html">LinkedIn</a></li></ul><a class="btn sm" href="mailto:bill.robinson@my.wheaton.edu">Contact Me</a></nav>
+</div></header>
+
+<main><section class="pb"><div class="wrap"><div class="sh"><p class="k">ENGR 101 &middot; Project 1</p><h1 class="h">Glowforge Laser Cutter: Coaster Project</h1><p class=sub>Designing a personalized coaster and turning a digital drawing into a physical object.</p></div></div></section><section class="sec "><div class="wrap"><p class="crumb"><a href="projects.html">&larr; All projects</a></p>
+<div class="two rev"><div class="card"><figure class="fig "><img src="assets/coaster-bill.jpeg" alt="Finished laser-cut draftboard coaster" loading="lazy"><figcaption>Figure 1. The finished coaster, with engraved lettering and center design and a cut outer edge.</figcaption></figure></div>
+<div class="prose"><h2 class="h2">Introduction</h2>
+<p>A laser cutter is a computer-controlled manufacturing tool that uses a focused beam of light to cut through or engrave materials with a high degree of precision. The Glowforge Pro is a CO&#8322; laser cutter with a 45-watt laser and a cutting area of roughly 19.5 by 11 inches. It can cut and engrave materials such as wood, acrylic, leather, cardboard and fabric. Users upload a digital design and set speed, power and engraving resolution for each operation, which makes the machine useful for prototypes, custom products and precisely shaped components.</p>
+<p>The goal of this project was to design and make a personalized coaster from medium-density draftboard. It has a circular outline, the words &ldquo;Wheaton Engineering&rdquo; around the edge, my name, and a geometric design in the center. A coaster is a simple but practical object, and it uses both of the laser cutter&rsquo;s main operations: engraving for the lettering and center design, and cutting to separate the circle from the surrounding sheet.</p></div></div>
+<div class="two"><div class="prose"><h2 class="h2">Methods</h2>
+<h3 class="h3">Preparing the design</h3>
+<p>I opened the provided coaster SVG file in Inkscape and saved a copy under my own name so the original would not be overwritten. With the text tool I replaced the sample name with &ldquo;Bill Robinson&rdquo; in Arial Rounded MT Bold at 24 points, as the workshop directed. I colored both text elements red and the central geometric design green. These colors separated the drawing into groups so each one could be given its own laser operation. I then converted everything to paths using Path &gt; Object to Path so the laser software could process the text, checked the design with a teaching assistant, and saved it as a plain SVG.</p>
+<h3 class="h3">Setting up the Glowforge</h3>
+<p>After the machine&rsquo;s camera finished focusing, I placed a sheet of medium draftboard inside, opened the Glowforge application, and uploaded my SVG. I positioned the design over an unused part of the sheet, selected Medium Draftboard as the Proofgrade material, and checked the placement again.</p>
+<p>I assigned each group its own settings, listed in the table. Lines per inch applies only to engraving, so it was not a cutting parameter.</p>
+<h3 class="h3">Running the job</h3>
+<p>I turned on the Compact Air Filter, pressed Print in the application, and pressed the flashing button on the machine when prompted. I watched the job the whole time and did not leave it unattended. Afterward I waited several minutes before opening the lid, removed the coaster, and shut down the Glowforge, air filter and power strip.</p></div>
+<div><div class="card"><figure class="fig "><img src="assets/glowforgepiccopy.webp" alt="The Glowforge laser cutter" loading="lazy"><figcaption>Figure 2. The Glowforge laser cutter used for this project.</figcaption></figure></div>
+<div class="card tbl"><table><thead><tr><th>Element</th><th>Operation</th><th>Speed</th><th>Power</th><th>LPI</th></tr></thead><tbody>
+<tr><td>Text (&ldquo;Wheaton Engineering&rdquo; and name)</td><td>Engrave</td><td>535</td><td>70</td><td>270</td></tr>
+<tr><td>Center design</td><td>Engrave</td><td>999</td><td>70</td><td>125</td></tr>
+<tr><td>Outer circle</td><td>Cut (Proofgrade)</td><td>187</td><td>Full</td><td>&ndash;</td></tr></tbody></table>
+<p class="cap">Table 1. Glowforge settings. All operations used one pass.</p></div></div></div>
+<div class="prose narrow"><h2 class="h2">Results</h2>
+<p>The Glowforge produced a circular draftboard coaster with the intended text, my name, the central geometric design, and a clean cut outer edge. The lettering and shapes are visibly engraved into the surface, and the perimeter separates the coaster from the rest of the sheet. The finished piece keeps the intended design and works as a coaster.</p>
+<h2 class="h2 sp">What I learned</h2>
+<p>This project showed me how a design file becomes a physical part. The color-coding in Inkscape is what tells the machine which lines to engrave and which to cut, and different parts of the same design need different settings. It was also a good first lesson in safe machine use: air filter on, supervise the job, and wait before opening the lid.</p></div>
+<div class="pager"><a href="projects.html"><span>Previous</span>All projects</a><a class="r" href="beam-break.html"><span>Next</span>3D-Printed Beam Test</a></div></div></section></main>
+<footer class="foot"><div class="wrap fi">
+<div class="fb"><img class="logo" src="assets/wheaton-logo.png" alt="Wheaton College logo" onerror="this.style.display='none'"><div><b>Bill Robinson</b><br><span>Engineering &middot; Wheaton College &middot; Class of 2030</span></div></div>
+<div class="fl"><a href="projects.html">Projects</a><a href="resume.html">Resume</a><a href="https://www.linkedin.com/in/william-robinson-b17538447/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:bill.robinson@my.wheaton.edu">Contact</a></div>
+</div></footer>
+<script src="js/main.js"></script></body></html>

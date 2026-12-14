@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D-Printed Beam Test | Bill Robinson</title>
+<meta name="description" content="Bill Robinson, engineering student at Wheaton College. Portfolio of projects, resume and LinkedIn.">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="nav" id="nav"><div class="ni">
+<a class="brand" href="index.html"><img class="logo" src="assets/wheaton-logo.png" alt="Wheaton College logo" onerror="this.style.display='none'"><span>Bill Robinson</span></a>
+<button class="tg" id="tg" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+<nav class="menu" id="menu"><ul><li><a class="nl" href="index.html">Home</a></li><li><a class="nl" href="about.html">About</a></li><li><a class="nl on" href="projects.html">Projects</a></li><li><a class="nl" href="resume.html">Resume</a></li><li><a class="nl" href="linkedin.html">LinkedIn</a></li></ul><a class="btn sm" href="mailto:bill.robinson@my.wheaton.edu">Contact Me</a></nav>
+</div></header>
+
+<main><section class="pb"><div class="wrap"><div class="sh"><p class="k">ENGR 101 &middot; Project 2</p><h1 class="h">3D-Printed Beam Test</h1><p class=sub>Printing a beam, then finding out how much load it could carry.</p></div></div></section><section class="sec "><div class="wrap"><p class="crumb"><a href="projects.html">&larr; All projects</a></p>
+<div class="prose narrow"><h2 class="h2">Project overview</h2>
+<p>A constant cross-section member under a bending load is a basic building block of mechanics. In this workshop each student printed a beam on a 3D printer and then broke it in a three-point bending test on an MTS test machine. Four cross sections were offered, all with the same area of 100 mm&sup2;: a square, a rectangle twice as wide as it is tall, a rectangle twice as tall as it is wide, and an equilateral triangle. Before the workshop each of us chose the one we thought would carry the most load, and the class compared results afterward.</p>
+<p>I chose the <strong>equilateral triangle</strong>. Holding the area at 100 mm&sup2; means each side is about 15.2 mm and the height is about 13.2 mm. Because all four beams have the same area, they use the same amount of material, so any difference in strength comes from the shape and how it sits in the load.</p></div>
+<div class="two rev"><div class="card"><figure class="fig "><img src="assets/Beam-dimensioncopy.png" alt="Side view of the triangular beam with dimensions" loading="lazy"><figcaption>Figure 1. Side view of the triangular beam with its dimensions.</figcaption></figure></div>
+<div class="card"><figure class="fig "><img src="assets/beam-designcopy.png" alt="Triangular beam in the CAD software before printing" loading="lazy"><figcaption>Figure 2. The beam in the SolidWorks model before printing, with my initials on one face.</figcaption></figure></div></div>
+<div class="two"><div class="prose"><h2 class="h2">Design and printing process</h2>
+<h3 class="h3">Modeling</h3>
+<p>I started from a provided SolidWorks file of the triangular beam and edited the text sketch so the raised letters read as my own initials. I rebuilt the model and exported it as an STL file, the format the printing software reads.</p>
+<h3 class="h3">Print setup</h3>
+<p>In Ultimaker Cura I laid the beam so a flat side rested on the build plate, with the initials not facing down. I printed in PLA on an Ultimaker printer with a 0.4 mm print core, using the Normal 0.15 mm profile, <strong>100% infill</strong> in a zig-zag pattern so the beam would be as close to solid and uniform as possible, and a slightly raised bed temperature of 62&deg;C (63&deg;C for the first layer) because of the metal build plate. A single beam takes roughly 50 to 90 minutes. Once the print cooled, the metal plate was flexed gently to release the part.</p></div>
+<div class="card"><figure class="fig "><img src="assets/ultimakercopy.webp" alt="Ultimaker 3D printer" loading="lazy"><figcaption>Figure 3. The Ultimaker 3D printer used to print the beams.</figcaption></figure></div></div>
+<div class="prose narrow"><h2 class="h2">Testing configuration</h2>
+<p>The beams were tested in three-point bending: the beam rests on two supports and the machine pushes down at the center until the beam fails. Figures 4 and 5 show the setup from the front and the side.</p></div>
+<div class="two"><div class="card"><figure class="fig "><img src="assets/image1.jpeg" alt="Front view of the beam in the three-point bending setup" loading="lazy"><figcaption>Figure 4. Front view of the beam in the bending test.</figcaption></figure></div>
+<div class="card"><figure class="fig "><img src="assets/image0.jpeg" alt="Side view of the beam in the three-point bending setup" loading="lazy"><figcaption>Figure 5. Side view of the same setup.</figcaption></figure></div></div>
+<div class="prose narrow"><h2 class="h2">Results</h2>
+<p>Figure 6 records the values measured during the test, and Figure 7 plots the expected linear fit against the actual measurements. Together they show how the printed PLA beam behaved under load and how closely it followed the straight-line response we would expect from a simple elastic beam.</p>
+<!-- TODO (Bill): add 1-2 sentences here with the breaking load and where the beam failed, read from Figure 6. -->
+</div>
+<div class="two"><div class="card"><figure class="fig "><img src="assets/3d-print-test1copy.jpg" alt="Table of test values for the beam break test" loading="lazy"><figcaption>Figure 6. Table of values recorded during the beam test.</figcaption></figure></div>
+<div class="card"><figure class="fig "><img src="assets/3d-print-graphcopy.jpg" alt="Graph of expected linear fit compared with measured values" loading="lazy"><figcaption>Figure 7. Expected linear fit compared with the measured values.</figcaption></figure></div></div>
+<div class="prose narrow"><h2 class="h2">Strengths and limitations</h2>
+<p>A 3D printer lets an engineer go from a CAD model to a physical part in an afternoon, with no tooling, and the MTS machine turns that part into measured data. Together they make it easy to test an idea instead of guessing. Printing builds a part layer by layer, though, so a printed part is not perfectly uniform: layer lines, print orientation and small imperfections can all change how it behaves under load. That is one reason the beams were printed at 100% infill, and it is a reason to treat printed results as close to, but not exactly equal to, theory.</p>
+<h2 class="h2 sp">Looking ahead</h2>
+<p>This workshop gave me a first look at the full cycle of designing, making and testing a part. I expect to use CAD, 3D printing and materials testing again in later engineering courses, wherever a design needs to be checked against real behavior.</p></div>
+<div class="pager"><a href="glowforge.html"><span>Previous</span>Glowforge Coaster</a><a class="r" href="eagle-scout.html"><span>Next</span>Eagle Scout Project</a></div></div></section></main>
+<footer class="foot"><div class="wrap fi">
+<div class="fb"><img class="logo" src="assets/wheaton-logo.png" alt="Wheaton College logo" onerror="this.style.display='none'"><div><b>Bill Robinson</b><br><span>Engineering &middot; Wheaton College &middot; Class of 2030</span></div></div>
+<div class="fl"><a href="projects.html">Projects</a><a href="resume.html">Resume</a><a href="https://www.linkedin.com/in/william-robinson-b17538447/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:bill.robinson@my.wheaton.edu">Contact</a></div>
+</div></footer>
+<script src="js/main.js"></script></body></html>
