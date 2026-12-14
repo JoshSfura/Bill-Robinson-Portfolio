@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bill Robinson — Mechanical Engineering student at Wheaton College, Jackson Hole, Montana. Portfolio of engineering projects, resume, and experience." />
+  <title>Bill Robinson | Engineering Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       SKIP LINK (accessibility)
+       ============================================================ -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+
+      <a class="nav__brand" href="#top" aria-label="Bill Robinson home">
+        <span class="nav__mark" aria-hidden="true">BR</span>
+        <span class="nav__name">Bill&nbsp;Robinson</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#top">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#resume">Resume</a></li>
+          <li><a class="nav__link" href="#linkedin">LinkedIn</a></li>
+        </ul>
+
+        <div class="nav__actions">
+          <a class="btn btn--ghost btn--sm" href="#contact">Contact&nbsp;Me</a>
+          <a class="btn btn--solid btn--sm" href="assets/Bill-Robinson-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       HERO / TOP BANNER — mountain photo
+       ============================================================ -->
+  <section class="hero" id="top">
+
+    <div class="hero__media" aria-hidden="true">
+      <img
+        class="hero__img"
+        id="heroImg"
+        src="assets/hero-mountains.jpg"
+        alt=""
+        data-fallback-title="hero-mountains.jpg"
+      />
+      <div class="hero__scrim"></div>
+      <div class="hero__grid"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">
+        <span class="pulse" aria-hidden="true"></span>
+        Mechanical Engineering &middot; Wheaton College &rsquo;28
+      </p>
+
+      <h1 class="hero__title">
+        Bill Robinson
+      </h1>
+
+      <p class="hero__tagline">
+        I design, print, and test the things I draw &mdash; from Teton backcountry
+        ideas to working hardware on the bench.
+      </p>
+
+      <div class="hero__meta">
+        <span class="chip">Jackson Hole, MT</span>
+        <span class="chip">Swim Team</span>
+        <span class="chip">CAD &amp; Fabrication</span>
+      </div>
+
+      <div class="hero__cta">
+        <a class="btn btn--solid" href="#projects">View Projects</a>
+        <a class="btn btn--ghost" href="#contact">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </div>
+
+  </section>
+
+
+  <main id="main">
+
+    <!-- ==========================================================
+         ELEVATOR PITCH / INTRO
+         ========================================================== -->
+    <section class="section section--intro" id="intro">
+      <div class="wrap">
+        <div class="intro">
+
+          <div class="intro__text reveal">
+            <p class="kicker">The Short Version</p>
+            <h2 class="h2">Engineering that leaves the screen.</h2>
+
+            <p class="lede">
+              I&rsquo;m a mechanical engineering student at Wheaton College, and I grew up
+              in Jackson Hole, Montana &mdash; a place that rewards people who can fix
+              things with what they have on hand. That habit followed me into the
+              machine shop. Most of what I enjoy starts as a sketch, becomes a CAD
+              model, and ends up as something I can hold, load, or break on a test
+              bench.
+            </p>
+
+            <p>
+              My work sits at the intersection of design and verification. I care as
+              much about <em>proving</em> a part works &mdash; instrumenting it, running
+              it, logging the data &mdash; as I do about modeling it cleanly. That is
+              the thread running through every project on this page: define the
+              problem, build the simplest thing that could solve it, then measure
+              whether it actually did.
+            </p>
+
+            <p>
+              Outside the lab I swim for Wheaton, which taught me more about pacing
+              and iteration than any single assignment has. A season and a design
+              cycle have a lot in common: you show up, you record what happened, and
+              you adjust.
+            </p>
+
+            <div class="intro__stats">
+              <div class="stat">
+                <span class="stat__num">2</span>
+                <span class="stat__label">Featured projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num">4</span>
+                <span class="stat__label">Resume revisions</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num">&rsquo;28</span>
+                <span class="stat__label">Expected graduation</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="intro__card reveal">
+            <div class="headshot">
+              <img
+                src="assets/headshot.jpg"
+                alt="Headshot of Bill Robinson"
+                onerror="this.classList.add('is-missing')"
+              />
+              <div class="headshot__fallback">
+                <span>assets/headshot.jpg</span>
+                <small>Add your headshot here</small>
+              </div>
+            </div>
+
+            <div class="intro__card-body">
+              <p class="intro__card-name">Bill Robinson</p>
+              <p class="intro__card-role">B.S. Mechanical Engineering</p>
+              <ul class="intro__card-list">
+                <li><span>School</span><span>Wheaton College</span></li>
+                <li><span>Hometown</span><span>Jackson Hole, MT</span></li>
+                <li><span>Team</span><span>Men&rsquo;s Swimming</span></li>
+                <li><span>Focus</span><span>Design &amp; Fabrication</span></li>
+              </ul>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         ABOUT
+         ========================================================== -->
+    <section class="section" id="about">
+      <div class="wrap">
+
+        <header class="section__head reveal">
+          <p class="kicker">01 &mdash; About</p>
+          <h2 class="h2">The person behind the parts.</h2>
+          <p class="section__sub">
+            A little context on how I got here, what I&rsquo;m studying, and what
+            I&rsquo;m building toward.
+          </p>
+        </header>
+
+        <div class="about">
+
+          <div class="about__col reveal">
+            <h3 class="h3">Background</h3>
+            <p>
+              Jackson Hole gave me a long runway for tinkering. Long winters, a
+              garage full of half-finished repairs, and a crowd of people who
+              assumed anything broken was worth one more attempt before it got
+              replaced. I learned to work with hand tools before I learned to work
+              with software, and I think that order matters &mdash; it keeps the
+              drawing honest about how the part will actually be made.
+            </p>
+            <p>
+              At Wheaton I&rsquo;ve leaned into the mechanical side of the curriculum:
+              statics and mechanics of materials, thermodynamics, and a growing
+              stack of manufacturing and design electives. Alongside that, I swim
+              competitively, which is its own lesson in tolerating repetition for
+              the sake of marginal gains.
+            </p>
+          </div>
+
+          <div class="about__col reveal">
+            <h3 class="h3">How I work</h3>
+            <p>
+              My default loop is simple: <strong>sketch, model, print, test, revise.</strong>
+              I prototype early and in cheap materials, because a PLA mock-up on a
+              Tuesday usually teaches me more than a perfect drawing on a Friday.
+              When something needs to be trusted &mdash; a bracket, a mount, a
+              sensor rig &mdash; I add instrumentation rather than intuition, and let
+              the numbers settle the argument.
+            </p>
+
+            <div class="tags">
+              <span class="tag">SolidWorks</span>
+              <span class="tag">Fusion 360</span>
+              <span class="tag">FDM 3D Printing</span>
+              <span class="tag">Glowforge / Laser Cutting</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">Beam-Break Sensing</span>
+              <span class="tag">Data Logging</span>
+              <span class="tag">Machine Shop</span>
+              <span class="tag">Technical Writing</span>
+            </div>
+          </div>
+
+          <div class="about__col reveal">
+            <h3 class="h3">Goals</h3>
+            <p>
+              I want to end up in a role where I own hardware from concept through
+              validation &mdash; product development, mechanical design, or an R&amp;D
+              team small enough that one person still touches the whole problem. I&rsquo;m
+              especially drawn to instrumentation-heavy work, where a design has to
+              be not just buildable but <em>measurable</em>.
+            </p>
+
+            <div class="timeline">
+              <div class="timeline__item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div>
+                  <p class="timeline__title">Wheaton College</p>
+                  <p class="timeline__meta">B.S. Mechanical Engineering &middot; Expected 2028</p>
+                </div>
+              </div>
+              <div class="timeline__item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div>
+                  <p class="timeline__title">Men&rsquo;s Swimming</p>
+                  <p class="timeline__meta">Collegiate athlete &middot; current</p>
+                </div>
+              </div>
+              <div class="timeline__item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div>
+                  <p class="timeline__title">Jackson Hole, MT</p>
+                  <p class="timeline__meta">Hometown &middot; design influenced by the valley</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         PROJECTS
+         ========================================================== -->
+    <section class="section section--alt" id="projects">
+      <div class="wrap">
+
+        <header class="section__head reveal">
+          <p class="kicker">02 &mdash; Projects</p>
+          <h2 class="h2">Selected engineering work.</h2>
+          <p class="section__sub">
+            Two projects that show the full arc: a digital design taken to a
+            physical cut, and a printed prototype taken to a measured result.
+          </p>
+        </header>
+
+        <!-- ---------- PROJECT 1 : GLOWFORGE ---------- -->
+        <article class="project reveal" id="project-glowforge">
+
+          <div class="project__media">
+            <img
+              src="assets/project-glowforge.jpg"
+              alt="Laser-cut assembly produced on the Glowforge"
+              onerror="this.classList.add('is-missing')"
+            />
+            <div class="project__media-fallback">
+              <span>assets/project-glowforge.jpg</span>
+              <small>Add a photo of the finished cut part</small>
+            </div>
+          </div>
+
+          <div class="project__body">
+            <div class="project__top">
+              <span class="project__index">Project 01</span>
+              <span class="project__badge">Fabrication</span>
+            </div>
+
+            <h3 class="h3">Glowforge Laser-Cut Assembly</h3>
+
+            <p class="project__lede">
+              A press-fit, flat-pack assembly designed in CAD and cut from sheet
+              stock on a Glowforge &mdash; a study in designing for a specific
+              machine instead of for a screen.
+            </p>
+
+            <p>
+              The assignment was deliberately open-ended: pick a functional object,
+              design it to be cut, and assemble it without fasteners. I chose a
+              modular desk organizer sized around the tools I actually use, so I
+              would have a real reason to critique the result afterward. The design
+              process started in 2D and moved to 3D once the tolerance chain became
+              the entire problem.
+            </p>
+
+            <h4 class="h4">Approach</h4>
+            <ul class="bullets">
+              <li>
+                <strong>Design intent first.</strong> I fixed the outside dimensions
+                and the slot count before drawing anything, then worked inward, so
+                the geometry could not drift while I iterated on details.
+              </li>
+              <li>
+                <strong>Kerf-aware modeling.</strong> The laser removes material,
+                so every joint had to be undersized by the measured kerf. I cut a
+                calibration coupon first and adjusted the model from the actual
+                numbers rather than the nominal ones.
+              </li>
+              <li>
+                <strong>Press-fit joints.</strong> No glue, no screws. The
+                assembly relies entirely on interference between mating tabs and
+                slots, which makes tolerance the single most important variable in
+                the whole design.
+              </li>
+              <li>
+                <strong>Two-material layering.</strong> I used contrasting acrylic
+                for the front panel so the assembly reads correctly in photographs
+                and in person, and so the layer stack is obvious at a glance.
+              </li>
+            </ul>
+
+            <h4 class="h4">What I took from it</h4>
+            <p>
+              The gap between &ldquo;a perfect model&rdquo; and &ldquo;a part that fits&rdquo;
+              is almost always a machine parameter, not a design mistake. Measuring
+              the kerf before committing to a full sheet saved an entire revision
+              cycle, and it changed how I model now: I treat material properties and
+              machine behavior as design inputs, not as post-processing details to
+              absorb later.
+            </p>
+
+            <div class="project__specs">
+              <div class="spec"><span>Machine</span><span>Glowforge</span></div>
+              <div class="spec"><span>Process</span><span>CO&#8322; laser cut</span></div>
+              <div class="spec"><span>Joints</span><span>Press-fit, no fasteners</span></div>
+              <div class="spec"><span>Software</span><span>CAD &rarr; vector cut file</span></div>
+            </div>
+
+            <div class="project__gallery">
+              <figure class="shot">
+                <img src="assets/gallery-glowforge-1.jpg" alt="Cut layout before assembly" onerror="this.closest('figure').classList.add('is-missing')" />
+                <figcaption>Cut layout &amp; sheet nesting</figcaption>
+              </figure>
+              <figure class="shot">
+                <img src="assets/gallery-glowforge-2.jpg" alt="Finished assembled part" onerror="this.closest('figure').classList.add('is-missing')" />
+                <figcaption>Assembled result</figcaption>
+              </figure>
+            </div>
+          </div>
+
+        </article>
+
+
+        <!-- ---------- PROJECT 2 : 3D PRINT + BEAM BREAK ---------- -->
+        <article class="project project--flip reveal" id="project-beam-break">
+
+          <div class="project__media">
+            <img
+              src="assets/project-beambreak.jpg"
+              alt="3D printed beam-break sensor housing mounted on the test setup"
+              onerror="this.classList.add('is-missing')"
+            />
+            <div class="project__media-fallback">
+              <span>assets/project-beambreak.jpg</span>
+              <small>Add a photo of the printed rig</small>
+            </div>
+          </div>
+
+          <div class="project__body">
+            <div class="project__top">
+              <span class="project__index">Project 02</span>
+              <span class="project__badge">Prototype &amp; Test</span>
+            </div>
+
+            <h3 class="h3">3D-Printed Beam-Break Sensor Fixture</h3>
+
+            <p class="project__lede">
+              A printed mount and housing that turns an off-the-shelf beam-break
+              sensor pair into a repeatable measurement instrument &mdash; then a
+              test campaign to find out how repeatable it really was.
+            </p>
+
+            <p>
+              Beam-break sensing is conceptually trivial: an emitter, a receiver, and
+              something interrupting the path. The engineering problem is that a
+              sensor is only as good as the fixture holding it. Any misalignment
+              between the two halves changes the effective beam diameter, which
+              changes the timing, which quietly corrupts every measurement downstream.
+              My goal was a housing that a teammate could install the same way twice.
+            </p>
+
+            <h4 class="h4">Approach</h4>
+            <ul class="bullets">
+              <li>
+                <strong>Constraint-driven geometry.</strong> I started from the
+                sensor datasheets rather than from a shape, converting emitter and
+                receiver footprints into hard mounting features so the housing could
+                not drift out of alignment during assembly.
+              </li>
+              <li>
+                <strong>Design for FDM.</strong> Every feature was drawn around what a
+                printer does well &mdash; no supports, no bridging across long gaps, and
+                wall thicknesses set to whole multiples of the nozzle diameter. The
+                part is printed in a single orientation and needs zero post-processing.
+              </li>
+              <li>
+                <strong>Printed alignment features.</strong> An integrated slot and
+                detent pair sets the gap between emitter and receiver, so the critical
+                dimension is enforced by the geometry instead of by a ruler.
+              </li>
+              <li>
+                <strong>Instrumented testing.</strong> I logged trip events through a
+                microcontroller and compared repeated installs against a fixed
+                reference target, which is what turned an assumption about repeatability
+                into something I could actually defend with data.
+              </li>
+              <li>
+                <strong>Iteration on the layer level.</strong> The first print failed
+                on hole tolerance for the sensor body. I revised the clearance in the
+                model, reprinted, and tested again &mdash; three prints before the fit
+                was consistent.
+              </li>
+            </ul>
+
+            <h4 class="h4">Results</h4>
+            <p>
+              The final fixture mounted and remounted without measurable drift in
+              trip timing, which was the whole objective. Beyond the part itself, the
+              project gave me a working method for instrumented prototyping: pick the
+              variable that matters, hold everything else fixed, and log enough data
+              that a disagreement becomes a number rather than a preference.
+            </p>
+
+            <div class="project__specs">
+              <div class="spec"><span>Process</span><span>FDM 3D printing</span></div>
+              <div class="spec"><span>Material</span><span>PLA / PETG</span></div>
+              <div class="spec"><span>Electronics</span><span>Beam-break pair + microcontroller</span></div>
+              <div class="spec"><span>Iterations</span><span>3 printed revisions</span></div>
+            </div>
+
+            <div class="project__gallery">
+              <figure class="shot">
+                <img src="assets/gallery-beam-1.jpg" alt="CAD model of the sensor housing" onerror="this.closest('figure').classList.add('is-missing')" />
+                <figcaption>CAD model</figcaption>
+              </figure>
+              <figure class="shot">
+                <img src="assets/gallery-beam-2.jpg" alt="Print in progress on the machine" onerror="this.closest('figure').classList.add('is-missing')" />
+                <figcaption>Print in progress</figcaption>
+              </figure>
+              <figure class="shot">
+                <img src="assets/gallery-beam-3.jpg" alt="Sensor mounted and wired for testing" onerror="this.closest('figure').classList.add('is-missing')" />
+                <figcaption>Mounted &amp; wired for test</figcaption>
+              </figure>
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         RESUME
+         ========================================================== -->
+    <section class="section" id="resume">
+      <div class="wrap">
+
+        <header class="section__head reveal">
+          <p class="kicker">03 &mdash; Resume</p>
+          <h2 class="h2">One page, four drafts, a lot of red ink.</h2>
+          <p class="section__sub">
+            A resume is a design artifact with a tolerance problem of its own &mdash;
+            it has to survive a six-second read. Here is how mine got there.
+          </p>
+        </header>
+
+        <div class="resume">
+
+          <div class="resume__main reveal">
+            <h3 class="h3">The document</h3>
+            <p>
+              My resume is a single page covering education, project work,
+              technical skills, and athletics. It is deliberately plain: one column,
+              a real type hierarchy, and no decorative elements that would compete
+              with the content. The version linked here is the current release.
+            </p>
+
+            <div class="resume__actions">
+              <a class="btn btn--solid" href="assets/Bill-Robinson-Resume.pdf" target="_blank" rel="noopener">
+                Open Resume (PDF)
+              </a>
+              <a class="btn btn--ghost" href="assets/Bill-Robinson-Resume.pdf" download>
+                Download
+              </a>
+            </div>
+
+            <h3 class="h3 h3--spaced">Revision history</h3>
+            <p>
+              I went through four meaningful iterations. Each one came from feedback
+              I went out and collected rather than from sitting with the document
+              alone, and each fixed a distinct class of problem.
+            </p>
+
+            <ol class="revisions">
+
+              <li class="revision">
+                <span class="revision__num">v1</span>
+                <div class="revision__body">
+                  <p class="revision__title">First assembly</p>
+                  <p class="revision__meta">Baseline &mdash; from scratch</p>
+                  <p>
+                    I built the first draft by pulling everything I had ever done onto
+                    the page and cutting until it fit. The content was accurate but the
+                    structure was flat: every line had equal visual weight, so nothing
+                    guided the reader. This is the version that taught me a resume needs
+                    a hierarchy before it needs more content.
+                  </p>
+                </div>
+              </li>
+
+              <li class="revision">
+                <span class="revision__num">v2</span>
+                <div class="revision__body">
+                  <p class="revision__title">Peer review</p>
+                  <p class="revision__meta">Feedback from classmates, inside and outside the course</p>
+                  <p>
+                    I handed printed copies to peers in and outside of class and asked
+                    them to read it in under a minute, then tell me what they remembered.
+                    The answers clustered immediately: they could repeat my role but not
+                    my results. That sent me back through every bullet to lead with an
+                    outcome and a number instead of a task description. I also cut the
+                    weakest third of the document outright.
+                  </p>
+                </div>
+              </li>
+
+              <li class="revision">
+                <span class="revision__num">v3</span>
+                <div class="revision__body">
+                  <p class="revision__title">Faculty office hours</p>
+                  <p class="revision__meta">Reviewed with professors during office hours</p>
+                  <p>
+                    Sitting down with faculty changed the framing rather than the
+                    wording. The main correction was scope: I had been describing class
+                    projects as assignments when I should have been describing them as
+                    engineering decisions. We rewrote the project section to emphasize
+                    the problem, the constraint I worked against, and the measured
+                    outcome &mdash; which is also why those two projects are the ones on
+                    this site.
+                  </p>
+                </div>
+              </li>
+
+              <li class="revision">
+                <span class="revision__num">v4</span>
+                <div class="revision__body">
+                  <p class="revision__title">CVC &amp; Writing Center</p>
+                  <p class="revision__meta">Final polish pass with professional reviewers</p>
+                  <p>
+                    The last pass came through the career center and the writing center.
+                    This round was mechanical: consistent tense and parallel structure
+                    across bullets, a tightened skills section, clean typographic
+                    spacing, and a keyword audit against real entry-level mechanical
+                    engineering postings. It also produced the version that aligns
+                    line-for-line with my LinkedIn profile below.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+          </div>
+
+          <aside class="resume__aside reveal">
+            <div class="resume__card">
+              <p class="resume__card-head">What changed, in short</p>
+              <ul class="checklist">
+                <li>Outcome-first bullets instead of duties</li>
+                <li>Real typographic hierarchy, one column</li>
+                <li>Projects framed as engineering decisions</li>
+                <li>Consistent tense &amp; parallel structure</li>
+                <li>Keyword-aligned with target postings</li>
+                <li>Pared down to a single page</li>
+              </ul>
+            </div>
+
+            <div class="resume__card resume__card--ghost">
+              <p class="resume__card-head">Feedback sources</p>
+              <ul class="checklist checklist--plain">
+                <li>Classmates, in and outside the course</li>
+                <li>Professors during office hours</li>
+                <li>Career &amp; Vocational Center</li>
+                <li>Writing Center</li>
+              </ul>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         LINKEDIN
+         ========================================================== -->
+    <section class="section section--alt" id="linkedin">
+      <div class="wrap">
+
+        <header class="section__head reveal">
+          <p class="kicker">04 &mdash; LinkedIn</p>
+          <h2 class="h2">The same story, kept current.</h2>
+          <p class="section__sub">
+            My LinkedIn is the living version of the resume &mdash; same claims, same
+            numbers, updated as projects ship.
+          </p>
+        </header>
+
+        <div class="linkedin reveal">
+
+          <div class="linkedin__card">
+            <div class="linkedin__head">
+              <div class="linkedin__avatar" aria-hidden="true">BR</div>
+              <div>
+                <p class="linkedin__name">Bill Robinson</p>
+                <p class="linkedin__role">Mechanical Engineering Student &middot; Wheaton College</p>
+                <p class="linkedin__loc">Jackson Hole, Montana</p>
+              </div>
+            </div>
+
+            <a
+              class="btn btn--linkedin"
+              href="https://www.linkedin.com/in/billrobinson"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.07c.67-1.2 2.3-2.47 4.73-2.47 5.06 0 6 3.33 6 7.65V24h-5v-7.6c0-1.8-.03-4.13-2.52-4.13-2.52 0-2.9 1.97-2.9 4v7.73h-5V8z"/>
+              </svg>
+              Connect on LinkedIn
+            </a>
+
+            <p class="linkedin__note">
+              Update the link in <code>index.html</code> to point at your profile.
+            </p>
+          </div>
+
+          <div class="linkedin__highlights">
+            <h3 class="h3">Correlates directly to the resume</h3>
+            <p class="section__sub section__sub--tight">
+              Three deliberate overlaps, so a recruiter who reads one and then the
+              other finds the same person.
+            </p>
+
+            <div class="highlight">
+              <span class="highlight__tag">Education</span>
+              <p class="highlight__title">Wheaton College &mdash; B.S. Mechanical Engineering, 2028</p>
+              <p>
+                Matches the education block on the resume word for word, including
+                expected graduation and relevant coursework.
+              </p>
+            </div>
+
+            <div class="highlight">
+              <span class="highlight__tag">Experience</span>
+              <p class="highlight__title">Project work &mdash; Glowforge &amp; 3D-printed sensor fixture</p>
+              <p>
+                The same two projects featured above appear as experience entries,
+                with the same process-and-result framing and the same numbers.
+              </p>
+            </div>
+
+            <div class="highlight">
+              <span class="highlight__tag">Skills</span>
+              <p class="highlight__title">CAD, FDM printing, laser cutting, instrumentation, machine shop</p>
+              <p>
+                The skills list is kept identical in both places, ordered by relevance
+                to the roles I&rsquo;m targeting.
+              </p>
+            </div>
+
+            <div class="highlight">
+              <span class="highlight__tag">Athletics</span>
+              <p class="highlight__title">Collegiate swimming &mdash; discipline &amp; iteration</p>
+              <p>
+                Listed on both, framed the same way: sustained commitment and
+                measured improvement over a season.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         CONTACT
+         ========================================================== -->
+    <section class="section section--contact" id="contact">
+      <div class="wrap">
+        <div class="contact reveal">
+
+          <div class="contact__text">
+            <p class="kicker">05 &mdash; Contact</p>
+            <h2 class="h2">Let&rsquo;s talk hardware.</h2>
+            <p class="lede">
+              Open to internships, co-ops, and student project collaborations.
+              The fastest way to reach me is email.
+            </p>
+
+            <div class="contact__actions">
+              <a class="btn btn--solid btn--lg" href="mailto:bill.robinson@example.com?subject=Portfolio%20Inquiry">
+                Contact Me
+              </a>
+              <a class="btn btn--ghost btn--lg" href="assets/Bill-Robinson-Resume.pdf" target="_blank" rel="noopener">
+                View Resume
+              </a>
+            </div>
+          </div>
+
+          <div class="contact__card">
+            <ul class="contact__list">
+              <li>
+                <span class="contact__label">Email</span>
+                <a href="mailto:bill.robinson@example.com">bill.robinson@example.com</a>
+              </li>
+              <li>
+                <span class="contact__label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/billrobinson" target="_blank" rel="noopener">/in/billrobinson</a>
+              </li>
+              <li>
+                <span class="contact__label">Location</span>
+                <span>Jackson Hole, Montana</span>
+              </li>
+              <li>
+                <span class="contact__label">School</span>
+                <span>Wheaton College</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div>
+        <p class="footer__name">Bill Robinson</p>
+        <p class="footer__meta">Mechanical Engineering &middot; Wheaton College</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#linkedin">LinkedIn</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer__copy">&copy; <span id="year">2026</span> Bill Robinson. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
